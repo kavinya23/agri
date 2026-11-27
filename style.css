@@ -1,0 +1,361 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background: #f4f8f1;
+    color: #243b2b;
+}
+
+/* LOGIN PAGE */
+
+.login-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #123d27, #39864c, #b5d6a5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 420px;
+}
+
+.login-box {
+    background: #ffffff;
+    padding: 42px 35px;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 15px 45px #092c1b55;
+}
+
+.login-icon {
+    font-size: 55px;
+    margin-bottom: 12px;
+}
+
+.login-box h1 {
+    color: #216b3b;
+    font-size: 30px;
+}
+
+.subtitle {
+    color: #829087;
+    margin: 10px 0 30px;
+}
+
+.login-box label {
+    display: block;
+    text-align: left;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #34513d;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d8e5d9;
+    border-radius: 9px;
+    margin-bottom: 20px;
+    outline: none;
+}
+
+.login-box input:focus {
+    border-color: #32824b;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 9px;
+    background: #287844;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-box button:hover {
+    background: #174e2d;
+}
+
+.login-footer {
+    font-size: 13px;
+    color: #829087;
+    margin-top: 25px;
+}
+
+/* DASHBOARD */
+
+.dashboard-page {
+    min-height: 100vh;
+}
+
+.dashboard-layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 250px;
+    background: #163f2b;
+    color: white;
+    padding: 30px 18px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.sidebar h2 {
+    font-size: 21px;
+    margin-bottom: 45px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar nav a,
+.logout {
+    color: #dcebe0;
+    text-decoration: none;
+    padding: 14px;
+    border-radius: 9px;
+    font-size: 14px;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.active {
+    background: #347a4b;
+    color: white;
+}
+
+.logout {
+    margin-top: auto;
+    background: #255c3a;
+}
+
+/* MAIN CONTENT */
+
+.main-content {
+    flex: 1;
+    padding: 35px;
+    min-width: 0;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.small-title {
+    color: #62936d;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.topbar h1 {
+    color: #1d472e;
+    font-size: 28px;
+}
+
+.welcome-text {
+    color: #829087;
+    margin-top: 8px;
+}
+
+.profile {
+    background: white;
+    padding: 12px 18px;
+    border-radius: 30px;
+    box-shadow: 0 3px 12px #183c2010;
+}
+
+/* HERO BANNER */
+
+.hero {
+    background: linear-gradient(120deg, #205c37, #579a5d);
+    padding: 38px;
+    border-radius: 20px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+    overflow: hidden;
+}
+
+.hero p {
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #d2e9d0;
+}
+
+.hero h2 {
+    font-size: 35px;
+    margin: 12px 0;
+}
+
+.hero span {
+    color: #e2f0e2;
+}
+
+.hero-emoji {
+    font-size: 100px;
+}
+
+.hero-button {
+    display: inline-block;
+    background: #f0f6dc;
+    color: #205c37;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin-top: 22px;
+    font-weight: bold;
+}
+
+/* SERVICE CARDS */
+
+.section-title {
+    color: #214a30;
+    margin-bottom: 20px;
+    font-size: 23px;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.service-card {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px #183c2010;
+    border: 1px solid #edf2e9;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px #183c2020;
+}
+
+.service-icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    color: #28613b;
+    margin-bottom: 10px;
+}
+
+.service-card p {
+    color: #7b887d;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.service-card a {
+    color: #34834d;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* FARMING TIP */
+
+.tips {
+    background: #e6f2e3;
+    padding: 25px;
+    border-radius: 14px;
+    margin-top: 30px;
+}
+
+.tips h2 {
+    color: #27613a;
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.tips p {
+    color: #617563;
+    line-height: 1.7;
+}
+
+footer {
+    text-align: center;
+    color: #89958b;
+    font-size: 13px;
+    padding: 30px 0 10px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 750px) {
+    .dashboard-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .sidebar h2 {
+        margin-bottom: 20px;
+    }
+
+    .sidebar nav {
+        gap: 5px;
+    }
+
+    .logout {
+        margin-top: 15px;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .hero {
+        padding: 25px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    .hero-emoji {
+        font-size: 60px;
+    }
+}
